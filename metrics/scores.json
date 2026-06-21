@@ -1,0 +1,7 @@
+{
+  "model_type": "random_forest",
+  "accuracy": 1.0,
+  "f1_score": 1.0,
+  "train_samples": 120,
+  "test_samples": 30
+}
