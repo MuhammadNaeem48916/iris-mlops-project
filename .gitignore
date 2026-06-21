@@ -1,0 +1,24 @@
+# Data and models — large files tracked by DVC, not Git
+*.pkl
+*.joblib
+*.h5
+*.pt
+
+# Keep DVC pointer files — these ARE committed to Git
+!*.dvc
+!.dvc/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+venv/
+.venv/
+.env
+*.egg-info/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
