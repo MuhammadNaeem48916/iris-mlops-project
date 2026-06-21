@@ -1,4 +1,5 @@
 {
+  
   "model_type": "logistic",
   "accuracy": 1.0,
   "f1_score": 1.0,
